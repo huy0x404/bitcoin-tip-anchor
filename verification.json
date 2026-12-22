@@ -1,0 +1,52 @@
+{
+  "source_sha256": "13c331d71ecf1efa9024efabdb49c90cea4c0c0096ac3c16289f7acdb58878cc",
+  "local": {
+    "direct_mode_tests_passed": 27,
+    "direct_mode_tests_failed": 0,
+    "test_command": "GENVM_VERSION=v0.6.0-rc19 python -m pytest -q",
+    "genvm_validation": "Contract loaded and executed by GenVM v0.6.0-rc19 in 27 Direct Mode tests",
+    "sdk_bundle": "v0.6.0-rc19",
+    "genlayer_test": "0.30.2",
+    "genlayer_py": "0.19.2",
+    "python": "3.12.10"
+  },
+  "live_tip_replay": {
+    "command": "GENVM_VERSION=v0.6.0-rc19 python scripts/replay_tip.py",
+    "sources": [
+      "https://blockchain.info/latestblock",
+      "https://mempool.space/api/blocks/tip/hash",
+      "https://mempool.space/api/blocks/tip/height"
+    ],
+    "observed_tip": {
+      "height": 981181,
+      "hash": "000000000000000000010bd7de42cefa58699c821de6ba50c09624213e56991f"
+    },
+    "validators_agreed": true,
+    "receipts": [
+      {
+        "number": 1,
+        "decision": {
+          "min_height": 0,
+          "blockchain": {"height": 981181, "hash": "000000000000000000010bd7de42cefa58699c821de6ba50c09624213e56991f"},
+          "mempool": {"height": 981181, "hash": "000000000000000000010bd7de42cefa58699c821de6ba50c09624213e56991f"},
+          "agreed": true,
+          "admitted": true,
+          "reason": ""
+        }
+      },
+      {
+        "number": 1,
+        "decision": {
+          "min_height": 991181,
+          "blockchain": {"height": 981181, "hash": "000000000000000000010bd7de42cefa58699c821de6ba50c09624213e56991f"},
+          "mempool": {"height": 981181, "hash": "000000000000000000010bd7de42cefa58699c821de6ba50c09624213e56991f"},
+          "agreed": true,
+          "admitted": false,
+          "reason": "below_min_height"
+        }
+      }
+    ],
+    "full_output": "evidence/replay_output.json"
+  },
+  "studio_dev_finalized_report": "not yet deployed; see evidence/local-verification.md"
+}

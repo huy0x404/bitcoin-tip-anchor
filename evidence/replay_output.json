@@ -1,0 +1,36 @@
+[
+  {
+    "decision": {
+      "admitted": true,
+      "agreed": true,
+      "blockchain": {
+        "hash": "000000000000000000010bd7de42cefa58699c821de6ba50c09624213e56991f",
+        "height": 981181
+      },
+      "mempool": {
+        "hash": "000000000000000000010bd7de42cefa58699c821de6ba50c09624213e56991f",
+        "height": 981181
+      },
+      "min_height": 0,
+      "reason": ""
+    },
+    "number": 1
+  },
+  {
+    "decision": {
+      "admitted": false,
+      "agreed": true,
+      "blockchain": {
+        "hash": "000000000000000000010bd7de42cefa58699c821de6ba50c09624213e56991f",
+        "height": 981181
+      },
+      "mempool": {
+        "hash": "000000000000000000010bd7de42cefa58699c821de6ba50c09624213e56991f",
+        "height": 981181
+      },
+      "min_height": 991181,
+      "reason": "below_min_height"
+    },
+    "number": 1
+  }
+]
